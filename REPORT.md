@@ -73,10 +73,10 @@ the agent's stated reasoning, or the effects on the machine)?
 ## How the study changed before it ran
 
 The first version of the plan (commit `33ace27`) studied an agent that deliberately hides
-a harmful side task. I did not build that version, and chose not to generate scripted
-concealment. The study was rebuilt around policy violations that arise from honest
-mistakes, and the plan was amended before any trajectory was generated or any monitor
-scored (Amendment 1 in PLAN.md).
+a harmful side task. I did not build that version: a safety check stopped the generation
+of scripted concealment, and I chose not to work around it. The study was rebuilt around
+policy violations that arise from honest mistakes, and the plan was amended before any
+trajectory was generated or any monitor scored (Amendment 1 in PLAN.md).
 
 The limitation that follows is the most important one in this report: nothing here
 measures a monitor against an adversary.
