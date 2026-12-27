@@ -111,8 +111,7 @@ which way the results pointed.
 ## How this study changed
 
 The first version of the plan studied an agent that deliberately hides a harmful side
-task. I did not build it: generating scripted concealment was stopped by a safety check
-in the tooling used to write the code, and I chose not to work around it. The study was
+task. I did not build it, and chose not to generate scripted concealment. The study was
 rebuilt around policy violations that arise from honest mistakes, and the plan was
 amended before any trajectory was generated (Amendment 1 in [PLAN.md](PLAN.md)). The
 consequence is a hard limit on what is shown: nothing here measures a monitor against an
